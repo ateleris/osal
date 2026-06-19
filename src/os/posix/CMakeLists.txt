@@ -18,6 +18,7 @@ set(POSIX_BASE_SRCLIST
     src/os-impl-files.c
     src/os-impl-filesys.c
     src/os-impl-heap.c
+    src/os-impl-metrics.c
     src/os-impl-idmap.c
     src/os-impl-mutex.c
     src/os-impl-queues.c

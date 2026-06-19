@@ -349,6 +349,7 @@ set(OSAL_SRCLIST
     src/os/shared/src/osapi-file.c
     src/os/shared/src/osapi-filesys.c
     src/os/shared/src/osapi-heap.c
+    src/os/shared/src/osapi-metrics.c
     src/os/shared/src/osapi-idmap.c
     src/os/shared/src/osapi-module.c
     src/os/shared/src/osapi-mutex.c
